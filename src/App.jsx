@@ -128,7 +128,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Pag1 />} />
+        <Route path="/firstreact" element={<Pag1 />} />
         <Route path="/Pag2" element={<Pag2 />} />
       </Routes>
     </BrowserRouter>
